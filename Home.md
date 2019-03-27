@@ -15,4 +15,8 @@ deleteAll key value || DELETEALL (same with all entries with this values)
 insert title length genre rating (create entry with given keys)
 
 **Example:** "**insert** Star_Wars_IV 131 Sci-Fi 10;"
+
+**Table**
+
+The created table will be visualized in the "table.txt" file. This is only for visualization and not for modify the table.
  
